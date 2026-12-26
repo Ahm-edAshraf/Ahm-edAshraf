@@ -1,76 +1,27 @@
-<img src="./assets/header.svg" width="100%" alt="Ahmed Ashraf">
+<a href="https://ahm-edashraf.github.io/portofolio/"><img src="./assets/shelf.png" width="100%" alt="I run ads, and build AI that does the boring parts. Five projects drawn as products on a supermarket shelf."></a>
 
-[Portfolio](https://ahm-edashraf.github.io/portofolio/) &nbsp; / &nbsp; [Email](mailto:ahmedashrafyas@gmail.com) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/ahmed-ashraf-5ab7bb334/)
+I'm Ahmed, a final-year data analytics student in Kuala Lumpur. In 2026 I ran Shopee and Lazada ads for SK-II and built the tools that sped up the reporting. I build with Claude Code and Codex, and I test what they give me before I trust it.
 
-I'm a Computer Science student specializing in Data Analytics. I work on web apps, AI automation, and applied ML. Based between Kuala Lumpur, Malaysia and KAEC, Saudi Arabia.
+[Portfolio](https://ahm-edashraf.github.io/portofolio/) · [LinkedIn](https://www.linkedin.com/in/ahmed-ashraf-5ab7bb334/) · [Email](mailto:ahmedashrafyas@gmail.com)
 
-### Selected projects
+### On the shelf
 
-**[FactoryPulse Lite](https://github.com/Ahm-edAshraf/FactoryPulse-Lite)**
+**AI Short-Video Agent** finds, edits, posts and tracks short videos every day, and runs its own A/B tests. It got 1.1M Instagram views in 5 weeks on a new account. The code is private.
 
-Predictive-maintenance dashboard built for V HACK USM 2026, benchmarked on NASA CMAPSS FD001. Estimates remaining useful life, tracks machine health, and helps prioritize maintenance.
+**[CodeDuck](https://codeduck-ten.vercel.app)** reviews GitHub pull requests and double-checks its own findings before it comments. Built and deployed in two days. The code is private.
 
-<sub>Python · XGBoost · Streamlit · Plotly · SHAP</sub>
+**[Siap](https://siap-chutes.vercel.app)** reads scholarship and grant packs, tells you if you qualify, and lists what's missing. [Code](https://github.com/Ahm-edAshraf/siap-chutes)
 
-**[FormAI](https://github.com/Ahm-edAshraf/FormAi)** · [demo](https://formai-ten.vercel.app/)
+**[FormAI](https://formai-ten.vercel.app/)** turns a plain-English description into a form you can edit, publish and track. [Code](https://github.com/Ahm-edAshraf/FormAi)
 
-A form builder that turns plain-English prompts into editable drafts. Includes personal and team workspaces, published snapshots, response analytics, and CSV exports.
+**FactoryPulse Lite** predicts how long a machine has left before it fails, with 58% less error than guessing the average on NASA engine data. [Code](https://github.com/Ahm-edAshraf/FactoryPulse-Lite)
 
-<sub>Next.js · React · TypeScript · Convex · Clerk · Groq</sub>
+### Smaller things
 
-**[NCR Ride Booking Analytics](https://github.com/Ahm-edAshraf/streamlit-uber-dataset-prediction)**
-
-Booking analytics and ride-completion predictions built around 150,000+ NCR records, with interactive dashboards and a LightGBM model.
-
-<sub>Python · Streamlit · LightGBM · scikit-learn · Plotly</sub>
-
-<details>
-<summary>More projects</summary>
-<br>
-
-**[APU Student Helper](https://github.com/Ahm-edAshraf/apu-student-help)**
-
-Gemini-powered study chat, task and study-time tracking, timetables, deadlines, and a document vault. Supports PDFs, images, documents, and ZIP archives, with PWA and offline support.
-
-<sub>Next.js 15 · React 19 · TypeScript · Supabase · Gemini · Tailwind CSS</sub>
-
-**[AI Code Reviewer](https://github.com/Ahm-edAshraf/ai-code-reviewer)**
-
-A GitHub App that reviews pull requests with Gemini. Processes webhook events, analyzes chunked diffs, and posts comments categorized by severity.
-
-<sub>Python · Flask · Gemini API · GitHub API</sub>
-
-**[Resume–Job Matching with NLP](https://github.com/Ahm-edAshraf/resume-parser)**
-
-A Colab-ready notebook for comparing resumes with job descriptions. Uses keyword extraction, semantic embeddings, PDF parsing, weighted similarity scores, and skill-gap analysis.
-
-<sub>Python · spaCy · KeyBERT · Sentence Transformers · scikit-learn · PyMuPDF</sub>
-
-</details>
-
-<details>
-<summary>Technical details</summary>
-<br>
-
-- FactoryPulse Lite also detects degradation change points and surfaces sensor drivers, using pandas and ruptures alongside the tools above.
-- FormAI uses Next.js 16, React 19, and Tailwind CSS 4. Published form snapshots are immutable.
-- The NCR project reports 98.3% AUC across 368 engineered features. It uses pandas for data processing and supports real-time predictions.
-
-</details>
-
-### Stack
-
-TypeScript, React, Next.js, and Tailwind for interfaces. Python, Flask, FastAPI, Node.js, and Express for backend work. PostgreSQL and Supabase for storage.
-
-For data and ML: pandas, NumPy, Plotly, scikit-learn, XGBoost, and LightGBM.
-
-<details>
-<summary>Other tools</summary>
-<br>
-
-JavaScript, Radix UI, SQLAlchemy, spaCy, KeyBERT, Sentence Transformers, LangChain, OpenAI, Gemini, Git, and GitHub.
-
-</details>
+- [GearGuard](https://gearguard-campus.vercel.app) stops students double-booking campus equipment
+- [Receipt AI](https://github.com/Ahm-edAshraf/receipt-ai) turns photos of receipts into an Excel sheet
+- [SAR Mission Console](https://github.com/Ahm-edAshraf/hackathon-sar) lets AI tools work with live rescue alerts through MCP
+- [Resume matcher](https://github.com/Ahm-edAshraf/resume-parser) scores a CV against a job description
 
 <details>
 <summary>GitHub activity</summary>
